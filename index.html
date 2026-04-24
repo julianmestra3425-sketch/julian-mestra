@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tecno Móvil - Tienda Oficial</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logoo.png" alt="Tecno Móvil">
+    </div>
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Celulares</a></li>
+      <li><a href="#">Ofertas</a></li>
+      <li class="cart-icon-container" id="cart-icon">
+        <span class="material-symbols-outlined">shopping_cart</span>
+        <span id="cart-count">0</span>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<aside id="cart-sidebar" class="cart-sidebar">
+  <div class="cart-header">
+    <h3>Tu Carrito</h3>
+    <button id="close-cart" class="close-btn">&times;</button>
+  </div>
+  <div id="cart-items" class="cart-items">
+    </div>
+  <div class="cart-footer">
+    <div class="total-container">
+      <strong>Total:</strong>
+      <span id="cart-total">$0</span>
+    </div>
+    <button class="checkout-btn">Finalizar Compra</button>
+  </div>
+</aside>
+
+<section class="merch555">
+  <img src="banner-celulares.jpg" alt="Ofertas de Celulares">
+</section>
+
+<section class="mensaje-marca">
+  <h2>TECNO MÓVIL</h2>
+  <p>Calidad, tecnología y estilo en la palma de tu mano.</p>
+</section>
+
+<section class="productos">
+  <h2>Celulares Destacados</h2>
+  <div class="contenedor-productos">
+    <div class="producto" data-id="1">
+      <img src="celular1.jpg" alt="iPhone 13">
+      <h3>iPhone 13</h3>
+      <p class="precio" data-valor="3500000">$3.500.000</p>
+      <div class="botones">
+        <button class="btn-add">Comprar</button>
+      </div>
+    </div>
+    <div class="producto" data-id="2">
+      <img src="celular2.jpg" alt="Samsung S23">
+      <h3>Samsung S23</h3>
+      <p class="precio" data-valor="3200000">$3.200.000</p>
+      <div class="botones">
+        <button class="btn-add">Comprar</button>
+      </div>
+    </div>
+    <div class="producto" data-id="3">
+      <img src="celular3.jpg" alt="Xiaomi Redmi Note 15 pro">
+      <h3>Xiaomi Redmi Note 15 pro</h3>
+      <p class="precio" data-valor="1200000">$1.200.000</p>
+      <div class="botones">
+        <button class="btn-add">Comprar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+      <div>
+        <h2>Tecno Móvil</h2>
+        <p>Tu tienda de confianza en tecnología 📱</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <a href="#">Instagram</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Tecno Móvil - Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
